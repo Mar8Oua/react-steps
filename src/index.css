@@ -1,0 +1,82 @@
+body{
+    display: flex;
+    justify-content:center;
+    margin-top: 90px;
+  }
+.card {
+ background-color: rgba(233, 231, 231, 0.555);
+ padding: 20px 60px;
+ width: 300px;
+ height: auto;
+ border-radius: 15px;
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+}
+.steps {
+  display: flex;
+  justify-content: space-between;
+  gap: 90px;
+}
+.steps h4:first-child {
+  background-color: rgb(185, 104, 231);
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  text-align: center;
+  color: white;
+}
+.steps h4{
+  background-color: rgb(192, 190, 194);
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  text-align: center;
+  color: white;
+}
+.buttons {
+  width: auto;
+  display: flex;
+  justify-content:space-between;
+  gap: 90px;
+}
+.buttons button {
+  background-color: rgb(192, 190, 194);
+   border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.steps .active {
+  background-color: rgb(185, 104, 231);
+  color: white;
+}
+.buttons .active {
+  background-color: rgb(185, 104, 231);
+  color: white;
+}.buttons .nonactive {
+  background-color: rgb(192, 190, 194);
+  color: black;
+}
+ .open, .close {
+   background-color: rgb(192, 190, 194);
+   border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  width: 80px;
+  font-size:40px;
+  text-align: center;
+  position: absolute;
+  top: 20px;
+  right: 20px;
+
+ }
+
+.open:hover{
+  background-color: seagreen;
+}
+.close:hover{
+  background-color: tomato;
+}
